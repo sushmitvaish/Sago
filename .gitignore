@@ -11,8 +11,6 @@ build/
 # Environment
 .env
 venv/
-env/
-ENV/
 
 # IDE
 .vscode/
@@ -25,5 +23,5 @@ ENV/
 credentials.json
 token.json
 
-# Logs
-*.log
+# Docs
+docs/

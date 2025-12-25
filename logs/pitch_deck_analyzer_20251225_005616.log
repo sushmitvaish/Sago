@@ -1,0 +1,1122 @@
+2025-12-25 00:56:16 | src.pdf_extractor | INFO | <module>:14 | OCR dependencies (pdf2image, pytesseract) available
+2025-12-25 00:56:16 | src.claim_verifier | INFO | <module>:12 | Tavily client imported successfully
+2025-12-25 00:56:17 | src.claim_verifier | INFO | __init__:26 | Initializing ClaimVerifier with model: mistral:7b
+2025-12-25 00:56:17 | src.claim_verifier | DEBUG | __init__:27 | Ollama URL: http://localhost:11434
+2025-12-25 00:56:17 | src.claim_verifier | INFO | __init__:31 | Tavily client initialized with API key
+2025-12-25 00:56:18 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:42 | ============================================================
+2025-12-25 00:56:18 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:43 | Starting analysis for: airbnb-original-deck-2008-160901110708.pdf
+2025-12-25 00:56:18 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:44 | ============================================================
+2025-12-25 00:56:18 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:45 | PDF path: sample_inputs/airbnb-original-deck-2008-160901110708.pdf
+2025-12-25 00:56:18 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:46 | Output directory: sample_outputs
+2025-12-25 00:56:18 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:47 | Investor profile: {'name': 'Investor', 'focus_areas': ['market_size', 'traction', 'team'], 'investment_stage': 'seed', 'risk_tolerance': 'medium', 'sectors_of_interest': ['fintech', 'saas', 'marketplace']}
+2025-12-25 00:56:18 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:55 | STEP 1: PDF Content Extraction
+2025-12-25 00:56:18 | src.pdf_extractor | INFO | __init__:29 | Initializing PitchDeckExtractor for: airbnb-original-deck-2008-160901110708.pdf
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | __init__:30 | Full path: sample_inputs/airbnb-original-deck-2008-160901110708.pdf
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | __init__:31 | OCR enabled: True
+2025-12-25 00:56:18 | src.pdf_extractor | INFO | extract_text:35 | Starting text extraction from: airbnb-original-deck-2008-160901110708.pdf
+2025-12-25 00:56:18 | src.pdf_extractor | INFO | extract_text:41 | PDF has 14 pages
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 179 chars from page 1
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 331 chars from page 2
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 308 chars from page 3
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 310 chars from page 4
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 395 chars from page 5
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 176 chars from page 6
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 345 chars from page 7
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 385 chars from page 8
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 210 chars from page 9
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 527 chars from page 10
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 952 chars from page 11
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 398 chars from page 12
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 537 chars from page 13
+2025-12-25 00:56:18 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 331 chars from page 14
+2025-12-25 00:56:18 | src.pdf_extractor | INFO | extract_text:50 | Standard extraction complete: 5626 total chars
+2025-12-25 00:56:29 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:59 | Extracted 14 pages from PDF
+2025-12-25 00:56:29 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:60 | Text content length: 7913 characters
+2025-12-25 00:56:29 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:61 | Metadata: {'num_pages': 14, 'file_name': 'airbnb-original-deck-2008-160901110708.pdf', 'file_size': 3808206}
+2025-12-25 00:56:29 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:66 | STEP 2: Claim Extraction
+2025-12-25 00:56:29 | src.claim_verifier | INFO | extract_claims:38 | Starting claim extraction from text (7913 chars)
+2025-12-25 00:56:29 | src.claim_verifier | DEBUG | extract_claims:76 | Will attempt claim extraction up to 2 times
+2025-12-25 00:56:29 | src.claim_verifier | INFO | extract_claims:79 | Claim extraction attempt 1/2
+2025-12-25 00:56:29 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 00:56:29 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.3
+2025-12-25 00:56:29 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 8767 chars
+2025-12-25 00:56:29 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 00:57:15 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (3124 chars)
+2025-12-25 00:57:15 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  {
+  "Claims": [
+    {
+      "Claim Text": "Couchsurfing.com Craigslist.com total users? temporary housing listings per week in the US. 07/09 — 07/16",
+      "Category": "market_size",
+      "Importan
+2025-12-25 00:57:15 | src.claim_verifier | DEBUG | extract_claims:99 | Parsing LLM response (3124 chars)
+2025-12-25 00:57:15 | src.claim_verifier | DEBUG | extract_claims:101 | Parsed 0 claims from response
+2025-12-25 00:57:15 | src.claim_verifier | WARNING | extract_claims:114 | No claims extracted on attempt 1, retrying...
+2025-12-25 00:57:15 | src.claim_verifier | INFO | extract_claims:79 | Claim extraction attempt 2/2
+2025-12-25 00:57:15 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 00:57:15 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.3
+2025-12-25 00:57:15 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 8767 chars
+2025-12-25 00:57:15 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 00:57:56 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (2848 chars)
+2025-12-25 00:57:56 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Here is the analysis of verifiable claims from the pitch deck:
+
+1. Claim: Couchsurfing.com and Craigslist have temporary housing listings per week in the US. (07/09 — 07/16)
+   - CATEGORY: market_siz
+2025-12-25 00:57:56 | src.claim_verifier | DEBUG | extract_claims:99 | Parsing LLM response (2848 chars)
+2025-12-25 00:57:56 | src.claim_verifier | DEBUG | extract_claims:101 | Parsed 13 claims from response
+2025-12-25 00:57:56 | src.claim_verifier | INFO | extract_claims:106 | Successfully extracted 13 claims on attempt 2
+2025-12-25 00:57:56 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:68 | Identified 13 verifiable claims
+2025-12-25 00:57:56 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:69 | Claims by category: {'unknown': 13}
+2025-12-25 00:57:56 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:70 | Claims by importance: {'unknown': 13}
+2025-12-25 00:57:56 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:75 | STEP 3: Claim Verification
+2025-12-25 00:57:56 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:84 | Claims sorted by importance (high→medium→low)
+2025-12-25 00:57:56 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 1/13: Couchsurfing.com and Craigslist have temporary housing listings per week in the US. (07/09 — 07/16)
+2025-12-25 00:57:56 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Couchsurfing.com and Craigslist have temporary housing listings per week in the US. (07/09 — 07/16)
+2025-12-25 00:57:56 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 00:57:56 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 00:57:56 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 00:57:56 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 503 chars
+2025-12-25 00:57:56 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 00:57:58 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (92 chars)
+2025-12-25 00:57:58 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Temporary housing listings per week on Couchsurfing.com and Craigslist US (07/09 - 07/16)"
+2025-12-25 00:57:58 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Temporary housing listings per week on Couchsurfing.com and Craigslist US (07/09 - 07/16)"
+2025-12-25 00:57:58 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Temporary housing listings per week on Couchsurfing.com and Craigslist US (07/09 - 07/16)
+2025-12-25 00:57:58 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Temporary housing listings per week on Couchsurfing.com and Craigslist US (07/09 - 07/16)
+2025-12-25 00:57:58 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Temporary housing listings per week on Couchsurfing.com and Craigslist US (07/09 - 07/16)
+2025-12-25 00:58:01 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 00:58:01 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: In mid-July 2009, Couchsurfing had 630,000 listings and Craigslist listed 17,000 temporary housing o
+2025-12-25 00:58:01 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 66135 chars
+2025-12-25 00:58:01 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 00:58:01 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 00:58:01 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 00:58:01 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 66744 chars
+2025-12-25 00:58:01 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 00:59:20 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (7702 chars)
+2025-12-25 00:59:20 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  | Claim/URL | Verdict | Confidence | Evidence | Concerns | Additional Context
+|---|---|---|---|---|
+| [Aviva News](https://www.aviva.com/news) | Verified | High | The website is official Aviva's news
+2025-12-25 00:59:20 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Couchsurfing.com and Craigslist have temporary hou
+2025-12-25 00:59:20 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 7702 chars
+2025-12-25 00:59:20 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 1
+2025-12-25 00:59:20 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 2/13: Total Available Market (TAM) for AirBed&Breakfast is trips booked worldwide.
+2025-12-25 00:59:20 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Total Available Market (TAM) for AirBed&Breakfast is trips booked worldwide.
+2025-12-25 00:59:20 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 00:59:20 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 00:59:20 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 00:59:20 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 480 chars
+2025-12-25 00:59:20 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 00:59:21 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (55 chars)
+2025-12-25 00:59:21 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "AirBnB Total Available Market trips booked worldwide"
+2025-12-25 00:59:21 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "AirBnB Total Available Market trips booked worldwide"
+2025-12-25 00:59:21 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: AirBnB Total Available Market trips booked worldwide
+2025-12-25 00:59:21 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: AirBnB Total Available Market trips booked worldwide
+2025-12-25 00:59:21 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: AirBnB Total Available Market trips booked worldwide
+2025-12-25 00:59:23 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 00:59:23 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: In 2024, Airbnb booked over 490 million nights worldwide, marking a 9.5% increase from 2023. The pla
+2025-12-25 00:59:23 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 6857 chars
+2025-12-25 00:59:23 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 00:59:23 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 00:59:23 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 00:59:23 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 7443 chars
+2025-12-25 00:59:23 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 00:59:39 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (825 chars)
+2025-12-25 00:59:39 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Verified
+Confidence: High
+Evidence: The provided data shows that in 2024, over 490 million nights and experiences were booked on Airbnb worldwide (source: https://backlinko.com/airbnb-stats)
+2025-12-25 00:59:39 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Total Available Market (TAM) for AirBed&Breakfast 
+2025-12-25 00:59:39 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 825 chars
+2025-12-25 00:59:39 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 2
+2025-12-25 00:59:39 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 3/13: Serviceable Available Market (SAM) for AirBed&Breakfast is 15% of the Total Available Market (TAM).
+2025-12-25 00:59:39 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Serviceable Available Market (SAM) for AirBed&Breakfast is 15% of the Total Available Market (TAM).
+2025-12-25 00:59:39 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 00:59:39 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 00:59:39 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 00:59:39 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 503 chars
+2025-12-25 00:59:39 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 00:59:40 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (85 chars)
+2025-12-25 00:59:40 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "AirBed&Breakfast Serviceable Available Market vs Total Available Market percentage"
+2025-12-25 00:59:40 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "AirBed&Breakfast Serviceable Available Market vs Total Available Market percentage"
+2025-12-25 00:59:40 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: AirBed&Breakfast Serviceable Available Market vs Total Available Market percentage
+2025-12-25 00:59:40 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: AirBed&Breakfast Serviceable Available Market vs Total Available Market percentage
+2025-12-25 00:59:40 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: AirBed&Breakfast Serviceable Available Market vs Total Available Market percentage
+2025-12-25 00:59:42 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 00:59:42 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Airbnb's serviceable available market is 10.6 million trips, which is 2% of the total available mark
+2025-12-25 00:59:42 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 5732 chars
+2025-12-25 00:59:42 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 00:59:42 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 00:59:42 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 00:59:42 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6341 chars
+2025-12-25 00:59:42 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 00:59:57 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1177 chars)
+2025-12-25 00:59:57 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Partially verified
+Confidence: High
+Evidence: The claim states that the Serviceable Available Market (SAM) for AirBed&Breakfast is 15% of the Total Available Market (TAM). According to the i
+2025-12-25 00:59:57 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Serviceable Available Market (SAM) for AirBed&Brea
+2025-12-25 00:59:57 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1177 chars
+2025-12-25 00:59:57 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 3
+2025-12-25 00:59:57 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 4/13: Share of Market for AirBed&Breakfast is projected by 2011.
+2025-12-25 00:59:57 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Share of Market for AirBed&Breakfast is projected by 2011.
+2025-12-25 00:59:57 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 00:59:57 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 00:59:57 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 00:59:57 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 462 chars
+2025-12-25 00:59:57 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 00:59:58 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (41 chars)
+2025-12-25 00:59:58 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "AirBnB market share projection by 2011"
+2025-12-25 00:59:58 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "AirBnB market share projection by 2011"
+2025-12-25 00:59:58 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: AirBnB market share projection by 2011
+2025-12-25 00:59:58 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: AirBnB market share projection by 2011
+2025-12-25 00:59:58 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: AirBnB market share projection by 2011
+2025-12-25 01:00:00 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:00:00 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: In 2011, Airbnb had reached one million bookings worldwide. The company's market share was estimated
+2025-12-25 01:00:00 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 5620 chars
+2025-12-25 01:00:00 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:00:00 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:00:00 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:00:00 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6188 chars
+2025-12-25 01:00:00 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:00:14 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (873 chars)
+2025-12-25 01:00:14 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  1. VERDICT: Verified
+2. CONFIDENCE: High
+3. EVIDENCE: The claim states that the share of market for AirBed&Breakfast is projected by 2011. The provided sources show that Airbnb had reached one millio
+2025-12-25 01:00:14 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Share of Market for AirBed&Breakfast is projected 
+2025-12-25 01:00:14 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 873 chars
+2025-12-25 01:00:14 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 4
+2025-12-25 01:00:14 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 5/13: Average fee revenue per trip with AirBed&Breakfast is $21.
+2025-12-25 01:00:14 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Average fee revenue per trip with AirBed&Breakfast is $21.
+2025-12-25 01:00:14 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:00:14 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:00:14 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:00:14 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 462 chars
+2025-12-25 01:00:14 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:00:15 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (38 chars)
+2025-12-25 01:00:15 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "AirBnB average fee revenue per trip"
+2025-12-25 01:00:15 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "AirBnB average fee revenue per trip"
+2025-12-25 01:00:15 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: AirBnB average fee revenue per trip
+2025-12-25 01:00:15 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: AirBnB average fee revenue per trip
+2025-12-25 01:00:15 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: AirBnB average fee revenue per trip
+2025-12-25 01:00:18 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:00:18 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Airbnb typically charges hosts around 3% per booking, but can go up to 14% with certain models. This
+2025-12-25 01:00:18 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 6345 chars
+2025-12-25 01:00:18 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:00:18 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:00:18 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:00:18 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6913 chars
+2025-12-25 01:00:18 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:00:42 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (2383 chars)
+2025-12-25 01:00:42 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Partially verified
+Confidence: Medium
+
+Evidence: The claim states that the average fee revenue per trip with AirBed&Breakfast (Airbnb) is $21. While there isn't a direct statement of the exa
+2025-12-25 01:00:42 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Average fee revenue per trip with AirBed&Breakfast
+2025-12-25 01:00:42 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 2383 chars
+2025-12-25 01:00:42 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 5
+2025-12-25 01:00:42 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 6/13: Commission taken by AirBed&Breakfast for each transaction is 10%.
+2025-12-25 01:00:42 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Commission taken by AirBed&Breakfast for each transaction is 10%.
+2025-12-25 01:00:42 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:00:42 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:00:42 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:00:42 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 469 chars
+2025-12-25 01:00:42 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:00:42 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (25 chars)
+2025-12-25 01:00:42 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "AirBnB commission rate"
+2025-12-25 01:00:42 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "AirBnB commission rate"
+2025-12-25 01:00:42 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: AirBnB commission rate
+2025-12-25 01:00:42 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: AirBnB commission rate
+2025-12-25 01:00:42 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: AirBnB commission rate
+2025-12-25 01:00:44 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:00:44 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Airbnb's commission rate is now 15.5% for hosts, effective from October 27, 2025. This replaces the 
+2025-12-25 01:00:44 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 6712 chars
+2025-12-25 01:00:44 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:00:44 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:00:44 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:00:44 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 7287 chars
+2025-12-25 01:00:44 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:01:01 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1091 chars)
+2025-12-25 01:01:01 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Contradicted
+
+Confidence: High
+
+Evidence: The claim states that AirBed&Breakfast (Airbnb) takes a commission of 10% for each transaction, however, the provided web search results show that a
+2025-12-25 01:01:01 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Commission taken by AirBed&Breakfast for each tran
+2025-12-25 01:01:01 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1091 chars
+2025-12-25 01:01:01 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 6
+2025-12-25 01:01:01 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 7/13: Average room price on AirBed&Breakfast is $70.
+2025-12-25 01:01:01 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Average room price on AirBed&Breakfast is $70.
+2025-12-25 01:01:01 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:01:01 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:01:01 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:01:01 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 450 chars
+2025-12-25 01:01:01 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:01:01 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (32 chars)
+2025-12-25 01:01:01 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Average AirBnB room price $70"
+2025-12-25 01:01:01 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Average AirBnB room price $70"
+2025-12-25 01:01:01 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Average AirBnB room price $70
+2025-12-25 01:01:01 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Average AirBnB room price $70
+2025-12-25 01:01:01 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Average AirBnB room price $70
+2025-12-25 01:01:06 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:01:06 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: The average Airbnb room price is around $70, but it varies by location and property type. In 2021, L
+2025-12-25 01:01:06 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 5907 chars
+2025-12-25 01:01:06 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:01:06 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:01:06 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:01:06 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6463 chars
+2025-12-25 01:01:06 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:01:20 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1123 chars)
+2025-12-25 01:01:20 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Partially Verified
+Confidence: High
+
+Evidence: The claim states that the average room price on AirBed&Breakfast (Airbnb) is $70. However, the evidence shows that while the average Airbnb roo
+2025-12-25 01:01:20 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Average room price on AirBed&Breakfast is $70.
+2025-12-25 01:01:20 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1123 chars
+2025-12-25 01:01:20 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 7
+2025-12-25 01:01:20 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 8/13: Joe Gebbia, one of the founders of AirBed&Breakfast, holds a patent for his product, CritBuns®.
+2025-12-25 01:01:20 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Joe Gebbia, one of the founders of AirBed&Breakfast, holds a patent for his product, CritBuns®.
+2025-12-25 01:01:20 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:01:20 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:01:20 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:01:20 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 499 chars
+2025-12-25 01:01:20 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:01:21 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (30 chars)
+2025-12-25 01:01:21 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Joe Gebbia CritBuns® patent"
+2025-12-25 01:01:21 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Joe Gebbia CritBuns® patent"
+2025-12-25 01:01:21 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Joe Gebbia CritBuns® patent
+2025-12-25 01:01:21 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Joe Gebbia CritBuns® patent
+2025-12-25 01:01:21 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Joe Gebbia CritBuns® patent
+2025-12-25 01:01:23 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:01:23 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Joe Gebbia patented CritBuns® in 2005. The patent was for ergonomic cushions designed to protect art
+2025-12-25 01:01:23 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 5638 chars
+2025-12-25 01:01:23 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:01:23 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:01:23 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:01:23 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6243 chars
+2025-12-25 01:01:23 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:01:38 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1087 chars)
+2025-12-25 01:01:38 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  1. VERDICT: Verified
+2. CONFIDENCE: High
+3. EVIDENCE: The claim that Joe Gebbia holds a patent for CritBuns® is supported by multiple sources, including an article on Artsy (<https://www.artsy.net/ar
+2025-12-25 01:01:38 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Joe Gebbia, one of the founders of AirBed&Breakfas
+2025-12-25 01:01:38 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1087 chars
+2025-12-25 01:01:38 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 8
+2025-12-25 01:01:38 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 9/13: Brian Chesky, another founder of AirBed&Breakfast, is an industrial design consultant.
+2025-12-25 01:01:38 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Brian Chesky, another founder of AirBed&Breakfast, is an industrial design consultant.
+2025-12-25 01:01:38 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:01:38 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:01:38 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:01:38 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 490 chars
+2025-12-25 01:01:38 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:01:39 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (44 chars)
+2025-12-25 01:01:39 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Brian Chesky industrial design consultant"
+2025-12-25 01:01:39 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Brian Chesky industrial design consultant"
+2025-12-25 01:01:39 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Brian Chesky industrial design consultant
+2025-12-25 01:01:39 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Brian Chesky industrial design consultant
+2025-12-25 01:01:39 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Brian Chesky industrial design consultant
+2025-12-25 01:01:41 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:01:41 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Brian Chesky is an industrial designer and the CEO of Airbnb, known for his design-focused approach 
+2025-12-25 01:01:41 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 5314 chars
+2025-12-25 01:01:41 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:01:41 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:01:41 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:01:41 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 5910 chars
+2025-12-25 01:01:41 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:01:53 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1090 chars)
+2025-12-25 01:01:53 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Verified
+Confidence: High
+
+Evidence: The web search results clearly show that Brian Chesky is an industrial designer by profession, having graduated from the Rhode Island School of Design wi
+2025-12-25 01:01:53 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Brian Chesky, another founder of AirBed&Breakfast,
+2025-12-25 01:01:53 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1090 chars
+2025-12-25 01:01:53 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 9
+2025-12-25 01:01:53 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 10/13: Nathan Blecharcyk, a developer for AirBed&Breakfast, created Facebook Apps “Your neighbors” and "Rol
+2025-12-25 01:01:53 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Nathan Blecharcyk, a developer for AirBed&Breakfast, created Facebook Apps “Your neighbors” and "Rol
+2025-12-25 01:01:53 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:01:53 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:01:53 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:01:53 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 515 chars
+2025-12-25 01:01:53 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:01:54 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (83 chars)
+2025-12-25 01:01:54 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Nathan Blecharcyk AirBed&Breakfast Facebook Apps 'Your neighbors' 'Rolodextrous'"
+2025-12-25 01:01:54 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Nathan Blecharcyk AirBed&Breakfast Facebook Apps 'Your neighbors' 'Rolodextrous'"
+2025-12-25 01:01:54 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Nathan Blecharcyk AirBed&Breakfast Facebook Apps 'Your neighbors' 'Rolodextrous'
+2025-12-25 01:01:54 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Nathan Blecharcyk AirBed&Breakfast Facebook Apps 'Your neighbors' 'Rolodextrous'
+2025-12-25 01:01:54 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Nathan Blecharcyk AirBed&Breakfast Facebook Apps 'Your neighbors' 'Rolodextrous'
+2025-12-25 01:01:56 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:01:56 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Nathan Blecharczyk co-founded Airbnb in 2008 with Brian Chesky and Joe Gebbia, initially named AirBe
+2025-12-25 01:01:56 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 4897 chars
+2025-12-25 01:01:56 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:01:56 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:01:56 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:01:56 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 5518 chars
+2025-12-25 01:01:56 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:02:11 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1191 chars)
+2025-12-25 01:02:11 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Verified
+Confidence: High
+Evidence: The claim that Nathan Blecharcyk, a developer for AirBed&Breakfast (later Airbnb), created Facebook Apps “Your neighbors” and "Rolodextrous" can be verifi
+2025-12-25 01:02:11 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Nathan Blecharcyk, a developer for AirBed&Breakfas
+2025-12-25 01:02:11 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1191 chars
+2025-12-25 01:02:11 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 10
+2025-12-25 01:02:11 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 11/13: Michael Seibel is the CEO and co-founder of www.justin.tv.
+2025-12-25 01:02:11 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Michael Seibel is the CEO and co-founder of www.justin.tv.
+2025-12-25 01:02:11 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:02:11 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:02:11 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:02:11 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 462 chars
+2025-12-25 01:02:11 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:02:12 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (45 chars)
+2025-12-25 01:02:12 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Michael Seibel CEO co-founder of Justin.tv"
+2025-12-25 01:02:12 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Michael Seibel CEO co-founder of Justin.tv"
+2025-12-25 01:02:12 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Michael Seibel CEO co-founder of Justin.tv
+2025-12-25 01:02:12 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Michael Seibel CEO co-founder of Justin.tv
+2025-12-25 01:02:12 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Michael Seibel CEO co-founder of Justin.tv
+2025-12-25 01:02:16 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:02:16 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Michael Seibel co-founded Justin.tv, which evolved into Twitch, and later became CEO of Socialcam be
+2025-12-25 01:02:16 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 6225 chars
+2025-12-25 01:02:16 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:02:16 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:02:16 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:02:16 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6793 chars
+2025-12-25 01:02:16 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:02:28 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (722 chars)
+2025-12-25 01:02:28 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Verified
+Confidence: High
+Evidence: The provided sources, including Wikipedia, a celebrity speaker's bio, a blog post, and Michael Seibel's personal website, consistently mention that Michae
+2025-12-25 01:02:28 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Michael Seibel is the CEO and co-founder of www.ju
+2025-12-25 01:02:28 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 722 chars
+2025-12-25 01:02:28 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 11
+2025-12-25 01:02:28 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 12/13: AirBed&Breakfast has received press coverage from websites such as webware.com, joshspear.com, masha
+2025-12-25 01:02:28 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: AirBed&Breakfast has received press coverage from websites such as webware.com, joshspear.com, masha
+2025-12-25 01:02:28 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:02:28 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:02:28 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:02:28 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 532 chars
+2025-12-25 01:02:28 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:02:29 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (94 chars)
+2025-12-25 01:02:29 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "AirBed&Breakfast press coverage on webware.com, joshspear.com, mashable.com, springwise.com"
+2025-12-25 01:02:29 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "AirBed&Breakfast press coverage on webware.com, joshspear.com, mashable.com, springwise.com"
+2025-12-25 01:02:29 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: AirBed&Breakfast press coverage on webware.com, joshspear.com, mashable.com, springwise.com
+2025-12-25 01:02:29 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: AirBed&Breakfast press coverage on webware.com, joshspear.com, mashable.com, springwise.com
+2025-12-25 01:02:29 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: AirBed&Breakfast press coverage on webware.com, joshspear.com, mashable.com, springwise.com
+2025-12-25 01:02:34 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:02:34 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 5484 chars
+2025-12-25 01:02:34 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:02:34 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:02:34 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:02:34 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6122 chars
+2025-12-25 01:02:34 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:02:46 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (986 chars)
+2025-12-25 01:02:46 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Partially verified
+Confidence: Medium
+
+Evidence: The claim states that AirBed&Breakfast (Airbnb) has received press coverage from websites such as webware.com, joshspear.com, mashable.com, a
+2025-12-25 01:02:46 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: AirBed&Breakfast has received press coverage from 
+2025-12-25 01:02:46 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 986 chars
+2025-12-25 01:02:46 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 12
+2025-12-25 01:02:46 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 13/13: User testimonials from AirBed&Breakfast include positive feedback from Josue F, Emily M, Jason R, an
+2025-12-25 01:02:46 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: User testimonials from AirBed&Breakfast include positive feedback from Josue F, Emily M, Jason R, an
+2025-12-25 01:02:46 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:02:46 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:02:46 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:02:46 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 512 chars
+2025-12-25 01:02:46 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:02:47 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (78 chars)
+2025-12-25 01:02:47 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "User testimonials from AirBed&Breakfast by Josue F, Emily M, Jason R, Dan A"
+2025-12-25 01:02:47 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "User testimonials from AirBed&Breakfast by Josue F, Emily M, Jason R, Dan A"
+2025-12-25 01:02:47 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: User testimonials from AirBed&Breakfast by Josue F, Emily M, Jason R, Dan A
+2025-12-25 01:02:47 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: User testimonials from AirBed&Breakfast by Josue F, Emily M, Jason R, Dan A
+2025-12-25 01:02:47 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: User testimonials from AirBed&Breakfast by Josue F, Emily M, Jason R, Dan A
+2025-12-25 01:02:50 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:02:50 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Testimonials from AirBed&Breakfast by Josue F, Emily M, Jason R, Dan A praise its unique approach an
+2025-12-25 01:02:50 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 3773 chars
+2025-12-25 01:02:50 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:02:50 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:02:50 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:02:50 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 4391 chars
+2025-12-25 01:02:50 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:03:03 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (842 chars)
+2025-12-25 01:03:03 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  VERDICT: partially verified
+CONFIRMATION: The testimonials from Josue F, Emily M, Jason R, and Dan A can be found in the AirBnB Series A Deck, but their identities cannot be definitively confirmed as
+2025-12-25 01:03:03 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: User testimonials from AirBed&Breakfast include po
+2025-12-25 01:03:03 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 842 chars
+2025-12-25 01:03:03 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 13
+2025-12-25 01:03:03 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:93 | Completed verification of 13 claims
+2025-12-25 01:03:03 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:97 | STEP 4: Question Generation
+2025-12-25 01:03:34 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:102 | Questions generated successfully
+2025-12-25 01:03:34 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:103 | Questions length: 3719 characters
+2025-12-25 01:03:34 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:108 | STEP 5: Follow-up Email Generation
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:114 | Follow-up email drafted successfully
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:115 | Email length: 1477 characters
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:119 | Compiling analysis results
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:128 | Analysis result compiled with 6 top-level keys
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:131 | Saving results to files
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | DEBUG | _save_results:159 | Saving results for airbnb-original-deck-2008-160901110708
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | DEBUG | _save_results:167 | Writing JSON to: sample_outputs/airbnb-original-deck-2008-160901110708_analysis.json
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | INFO | _save_results:170 | JSON analysis saved: sample_outputs/airbnb-original-deck-2008-160901110708_analysis.json
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | DEBUG | _save_results:174 | Writing report to: sample_outputs/airbnb-original-deck-2008-160901110708_report.txt
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | INFO | _save_results:177 | Text report saved: sample_outputs/airbnb-original-deck-2008-160901110708_report.txt
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:133 | Results saved to: sample_outputs/airbnb-original-deck-2008-160901110708_report.txt
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:138 | ============================================================
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:139 | Analysis completed successfully for: airbnb-original-deck-2008-160901110708.pdf
+2025-12-25 01:03:44 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:140 | ============================================================
+2025-12-25 01:03:45 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:42 | ============================================================
+2025-12-25 01:03:45 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:43 | Starting analysis for: intercom.pdf
+2025-12-25 01:03:45 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:44 | ============================================================
+2025-12-25 01:03:45 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:45 | PDF path: sample_inputs/intercom.pdf
+2025-12-25 01:03:45 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:46 | Output directory: sample_outputs
+2025-12-25 01:03:45 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:47 | Investor profile: {'name': 'Investor', 'focus_areas': ['market_size', 'traction', 'team'], 'investment_stage': 'seed', 'risk_tolerance': 'medium', 'sectors_of_interest': ['fintech', 'saas', 'marketplace']}
+2025-12-25 01:03:45 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:55 | STEP 1: PDF Content Extraction
+2025-12-25 01:03:45 | src.pdf_extractor | INFO | __init__:29 | Initializing PitchDeckExtractor for: intercom.pdf
+2025-12-25 01:03:45 | src.pdf_extractor | DEBUG | __init__:30 | Full path: sample_inputs/intercom.pdf
+2025-12-25 01:03:45 | src.pdf_extractor | DEBUG | __init__:31 | OCR enabled: True
+2025-12-25 01:03:45 | src.pdf_extractor | INFO | extract_text:35 | Starting text extraction from: intercom.pdf
+2025-12-25 01:03:45 | src.pdf_extractor | INFO | extract_text:41 | PDF has 8 pages
+2025-12-25 01:03:45 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 12 chars from page 1
+2025-12-25 01:03:45 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 401 chars from page 2
+2025-12-25 01:03:45 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 645 chars from page 3
+2025-12-25 01:03:45 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 437 chars from page 4
+2025-12-25 01:03:45 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 123 chars from page 5
+2025-12-25 01:03:45 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 281 chars from page 6
+2025-12-25 01:03:45 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 162 chars from page 7
+2025-12-25 01:03:45 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 214 chars from page 8
+2025-12-25 01:03:45 | src.pdf_extractor | INFO | extract_text:50 | Standard extraction complete: 2410 total chars
+2025-12-25 01:03:45 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:59 | Extracted 8 pages from PDF
+2025-12-25 01:03:45 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:60 | Text content length: 2410 characters
+2025-12-25 01:03:45 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:61 | Metadata: {'num_pages': 8, 'file_name': 'intercom.pdf', 'file_size': 161624}
+2025-12-25 01:03:45 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:66 | STEP 2: Claim Extraction
+2025-12-25 01:03:45 | src.claim_verifier | INFO | extract_claims:38 | Starting claim extraction from text (2410 chars)
+2025-12-25 01:03:45 | src.claim_verifier | DEBUG | extract_claims:76 | Will attempt claim extraction up to 2 times
+2025-12-25 01:03:45 | src.claim_verifier | INFO | extract_claims:79 | Claim extraction attempt 1/2
+2025-12-25 01:03:45 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:03:45 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.3
+2025-12-25 01:03:45 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 3264 chars
+2025-12-25 01:03:45 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:04:19 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (4119 chars)
+2025-12-25 01:04:19 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Here is a breakdown of the verifiable claims in the pitch deck:
+
+1.
+CLAIM: Intercom team includes Eoghan McCabe (CEO, product, visual design), Des Traynor (COO, customer development, user experience 
+2025-12-25 01:04:19 | src.claim_verifier | DEBUG | extract_claims:99 | Parsing LLM response (4119 chars)
+2025-12-25 01:04:19 | src.claim_verifier | DEBUG | extract_claims:101 | Parsed 8 claims from response
+2025-12-25 01:04:19 | src.claim_verifier | INFO | extract_claims:109 | Successfully extracted 8 claims on first attempt
+2025-12-25 01:04:19 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:68 | Identified 8 verifiable claims
+2025-12-25 01:04:19 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:69 | Claims by category: {'team': 1, 'market_size': 3, 'product': 1, 'competitors': 1, 'traction': 1, 'financial': 1}
+2025-12-25 01:04:19 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:70 | Claims by importance: {'high': 5, 'medium': 3}
+2025-12-25 01:04:19 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:75 | STEP 3: Claim Verification
+2025-12-25 01:04:19 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:84 | Claims sorted by importance (high→medium→low)
+2025-12-25 01:04:19 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 1/8: Intercom team includes Eoghan McCabe (CEO, product, visual design), Des Traynor (COO, customer devel
+2025-12-25 01:04:19 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Intercom team includes Eoghan McCabe (CEO, product, visual design), Des Traynor (COO, customer devel
+2025-12-25 01:04:19 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: team, importance: high
+2025-12-25 01:04:19 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:04:19 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:04:19 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 821 chars
+2025-12-25 01:04:19 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:04:22 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (289 chars)
+2025-12-25 01:04:22 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Eoghan McCabe CEO Intercom, Des Traynor COO Intercom, Ciaran Lee CTO Intercom, David Barrett front-end engineering Intercom, prolific speakers bloggers software design development SaaS business, ran
+2025-12-25 01:04:22 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Eoghan McCabe CEO Intercom, Des Traynor COO Intercom, Ciaran Lee CTO Intercom, David Barrett front-end engineering Intercom, prolific speakers bloggers software design development SaaS business, ran Contrast web software design consultancy 4 years, launched Qwitter Exceptional acquired"
+2025-12-25 01:04:22 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Eoghan McCabe CEO Intercom, Des Traynor COO Intercom, Ciaran Lee CTO Intercom, David Barrett front-end engineering Intercom, prolific speakers bloggers software design development SaaS business, ran Contrast web software design consultancy 4 years, launched Qwitter Exceptional acquired
+2025-12-25 01:04:22 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Eoghan McCabe CEO Intercom, Des Traynor COO Intercom, Ciaran Lee CTO Intercom, David Barrett front-end engineering Intercom, prolific speakers bloggers software design development SaaS business, ran Contrast web software design consultancy 4 years, launched Qwitter Exceptional acquired
+2025-12-25 01:04:22 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Eoghan McCabe CEO Intercom, Des Traynor COO Intercom, Ciaran Lee CTO Intercom, David Barrett front-end engineering Intercom, prolific speakers bloggers software design development SaaS business, ran Contrast web software design consultancy 4 years, launched Qwitter Exceptional acquired
+2025-12-25 01:04:24 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:04:24 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Eoghan McCabe is the CEO of Intercom, Des Traynor is the COO, and Ciaran Lee is the former CTO; Inte
+2025-12-25 01:04:24 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 4989 chars
+2025-12-25 01:04:24 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:04:24 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:04:24 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:04:24 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 5916 chars
+2025-12-25 01:04:24 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:04:38 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1242 chars)
+2025-12-25 01:04:38 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Verified
+
+Confidence: High
+
+Evidence: The claim states that the Intercom team includes Eoghan McCabe (CEO, product, visual design), Des Traynor (COO, customer development, user experience de
+2025-12-25 01:04:38 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Intercom team includes Eoghan McCabe (CEO, product
+2025-12-25 01:04:38 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1242 chars
+2025-12-25 01:04:38 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 1
+2025-12-25 01:04:38 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 2/8: Intercom is…simple install like Google Analytics, customer base browsing (e.g. signed-up today, on p
+2025-12-25 01:04:38 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Intercom is…simple install like Google Analytics, customer base browsing (e.g. signed-up today, on p
+2025-12-25 01:04:38 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: product, importance: high
+2025-12-25 01:04:38 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:04:38 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:04:38 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 831 chars
+2025-12-25 01:04:38 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:04:40 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (165 chars)
+2025-12-25 01:04:40 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Intercom - simple install like Google Analytics, customer base browsing, individual customer research, advanced in-app messaging, customer relationship management"
+2025-12-25 01:04:40 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Intercom - simple install like Google Analytics, customer base browsing, individual customer research, advanced in-app messaging, customer relationship management"
+2025-12-25 01:04:40 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Intercom - simple install like Google Analytics, customer base browsing, individual customer research, advanced in-app messaging, customer relationship management
+2025-12-25 01:04:40 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Intercom - simple install like Google Analytics, customer base browsing, individual customer research, advanced in-app messaging, customer relationship management
+2025-12-25 01:04:40 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Intercom - simple install like Google Analytics, customer base browsing, individual customer research, advanced in-app messaging, customer relationship management
+2025-12-25 01:04:42 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:04:42 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Intercom offers live chat, in-app messaging, and CRM tools for customer engagement and support. It i
+2025-12-25 01:04:42 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 5721 chars
+2025-12-25 01:04:42 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:04:42 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:04:42 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:04:42 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6658 chars
+2025-12-25 01:04:42 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:04:51 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (765 chars)
+2025-12-25 01:04:51 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Verified
+Confidence: High
+Evidence: The claim that Intercom offers live chat, in-app messaging, CRM tools for customer engagement and support is supported by the web search results which men
+2025-12-25 01:04:51 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Intercom is…simple install like Google Analytics, 
+2025-12-25 01:04:51 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 765 chars
+2025-12-25 01:04:51 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 2
+2025-12-25 01:04:51 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 3/8: Now: SaaS providers ($21 billion market, $93 billion in 2016 — Forrester) Later: mobile and desktop 
+2025-12-25 01:04:51 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Now: SaaS providers ($21 billion market, $93 billion in 2016 — Forrester) Later: mobile and desktop 
+2025-12-25 01:04:51 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: market_size, importance: high
+2025-12-25 01:04:51 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:04:51 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:04:51 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 517 chars
+2025-12-25 01:04:51 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:04:52 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (86 chars)
+2025-12-25 01:04:52 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "SaaS market ($21b now, $93b in 2016) transition to mobile and desktop app providers"
+2025-12-25 01:04:52 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "SaaS market ($21b now, $93b in 2016) transition to mobile and desktop app providers"
+2025-12-25 01:04:52 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: SaaS market ($21b now, $93b in 2016) transition to mobile and desktop app providers
+2025-12-25 01:04:52 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: SaaS market ($21b now, $93b in 2016) transition to mobile and desktop app providers
+2025-12-25 01:04:52 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: SaaS market ($21b now, $93b in 2016) transition to mobile and desktop app providers
+2025-12-25 01:04:57 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:04:57 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: The SaaS market grew from $21 billion in 2016 to $93 billion in 2025, with a projected shift towards
+2025-12-25 01:04:57 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 6265 chars
+2025-12-25 01:04:57 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:04:57 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:04:57 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:04:57 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6888 chars
+2025-12-25 01:04:57 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:05:14 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1288 chars)
+2025-12-25 01:05:14 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  VERDICT: Verified
+
+CONFIDENCE: High
+
+EVIDENCE: The source provided, a blog post from RIB Software, cites Gartner's prediction of worldwide spending on public cloud services reaching $723 billion in 2
+2025-12-25 01:05:14 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Now: SaaS providers ($21 billion market, $93 billi
+2025-12-25 01:05:14 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1288 chars
+2025-12-25 01:05:14 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 3
+2025-12-25 01:05:14 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 4/8: Landscape / competitors: Social media research / management - Radian 6, Sprout Social, Hootsuite, Cr
+2025-12-25 01:05:14 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Landscape / competitors: Social media research / management - Radian 6, Sprout Social, Hootsuite, Cr
+2025-12-25 01:05:14 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: competitors, importance: high
+2025-12-25 01:05:14 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:05:14 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:05:14 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 732 chars
+2025-12-25 01:05:14 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:05:16 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (186 chars)
+2025-12-25 01:05:16 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Radian 6, Sprout Social, Hootsuite, Crowdbooster, Uservoice, Tender, Get Satisfaction, Assistly, Zendesk, KISSinsights, Campaign Monitor, Mail Chimp, Hello Bar, KISSmetrics, Mix Panel"
+2025-12-25 01:05:16 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Radian 6, Sprout Social, Hootsuite, Crowdbooster, Uservoice, Tender, Get Satisfaction, Assistly, Zendesk, KISSinsights, Campaign Monitor, Mail Chimp, Hello Bar, KISSmetrics, Mix Panel"
+2025-12-25 01:05:16 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Radian 6, Sprout Social, Hootsuite, Crowdbooster, Uservoice, Tender, Get Satisfaction, Assistly, Zendesk, KISSinsights, Campaign Monitor, Mail Chimp, Hello Bar, KISSmetrics, Mix Panel
+2025-12-25 01:05:16 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Radian 6, Sprout Social, Hootsuite, Crowdbooster, Uservoice, Tender, Get Satisfaction, Assistly, Zendesk, KISSinsights, Campaign Monitor, Mail Chimp, Hello Bar, KISSmetrics, Mix Panel
+2025-12-25 01:05:16 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Radian 6, Sprout Social, Hootsuite, Crowdbooster, Uservoice, Tender, Get Satisfaction, Assistly, Zendesk, KISSinsights, Campaign Monitor, Mail Chimp, Hello Bar, KISSmetrics, Mix Panel
+2025-12-25 01:05:18 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:05:18 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Hootsuite and Sprout Social are top social media management tools; Hootsuite excels in scheduling an
+2025-12-25 01:05:18 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 6980 chars
+2025-12-25 01:05:18 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:05:18 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:05:18 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:05:18 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 7818 chars
+2025-12-25 01:05:18 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:05:35 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1390 chars)
+2025-12-25 01:05:35 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: verified
+Confidence: high
+
+Evidence: The provided web search results confirm that Radian 6, Sprout Social, Hootsuite, Crowdbooster, Uservoice, Tender, Get Satisfaction, Assistly (later rebra
+2025-12-25 01:05:35 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Landscape / competitors: Social media research / m
+2025-12-25 01:05:35 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1390 chars
+2025-12-25 01:05:35 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 4
+2025-12-25 01:05:35 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 5/8: $600k convertible note with 18 months of runway to work on product-market fit, customer development,
+2025-12-25 01:05:35 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: $600k convertible note with 18 months of runway to work on product-market fit, customer development,
+2025-12-25 01:05:35 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: financial, importance: high
+2025-12-25 01:05:35 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:05:35 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:05:35 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 622 chars
+2025-12-25 01:05:35 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:05:37 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (156 chars)
+2025-12-25 01:05:37 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "600k convertible note, 18 months runway, product-market fit, customer development, early marketing efforts, profitability, future funding in 12-18 months"
+2025-12-25 01:05:37 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "600k convertible note, 18 months runway, product-market fit, customer development, early marketing efforts, profitability, future funding in 12-18 months"
+2025-12-25 01:05:37 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: 600k convertible note, 18 months runway, product-market fit, customer development, early marketing efforts, profitability, future funding in 12-18 months
+2025-12-25 01:05:37 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: 600k convertible note, 18 months runway, product-market fit, customer development, early marketing efforts, profitability, future funding in 12-18 months
+2025-12-25 01:05:37 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: 600k convertible note, 18 months runway, product-market fit, customer development, early marketing efforts, profitability, future funding in 12-18 months
+2025-12-25 01:05:43 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:05:43 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: A $600k convertible note over 18 months aids startups in achieving product-market fit and customer d
+2025-12-25 01:05:43 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 5469 chars
+2025-12-25 01:05:43 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:05:43 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:05:43 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:05:43 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6197 chars
+2025-12-25 01:05:43 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:05:56 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1041 chars)
+2025-12-25 01:05:56 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  1. VERDICT: Verified
+2. CONFIDENCE: High
+3. EVIDENCE: The claim about the $600k convertible note providing 18 months of runway to work on product-market fit, customer development, early marketing eff
+2025-12-25 01:05:56 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: $600k convertible note with 18 months of runway to
+2025-12-25 01:05:56 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1041 chars
+2025-12-25 01:05:56 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 5
+2025-12-25 01:05:56 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 6/8: Building meaningful relationships with customers is hard / impossible for SaaS providers (meaningful
+2025-12-25 01:05:56 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Building meaningful relationships with customers is hard / impossible for SaaS providers (meaningful
+2025-12-25 01:05:56 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: market_size, importance: medium
+2025-12-25 01:05:56 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:05:56 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:05:56 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 579 chars
+2025-12-25 01:05:56 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:05:57 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (71 chars)
+2025-12-25 01:05:57 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "SaaS providers struggling with loyal customers for profitable growth"
+2025-12-25 01:05:57 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "SaaS providers struggling with loyal customers for profitable growth"
+2025-12-25 01:05:57 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: SaaS providers struggling with loyal customers for profitable growth
+2025-12-25 01:05:57 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: SaaS providers struggling with loyal customers for profitable growth
+2025-12-25 01:05:57 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: SaaS providers struggling with loyal customers for profitable growth
+2025-12-25 01:05:59 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:05:59 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: SaaS providers struggle with customer loyalty due to poor onboarding, ineffective support, and outda
+2025-12-25 01:05:59 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 7319 chars
+2025-12-25 01:05:59 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:05:59 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:05:59 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:05:59 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 8004 chars
+2025-12-25 01:05:59 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:06:13 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1173 chars)
+2025-12-25 01:06:13 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Partially Verified
+Confidence: High
+
+Evidence: The provided sources support the claim that building meaningful relationships with customers is challenging for SaaS providers, leading to issu
+2025-12-25 01:06:13 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Building meaningful relationships with customers i
+2025-12-25 01:06:13 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1173 chars
+2025-12-25 01:06:13 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 6
+2025-12-25 01:06:13 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 7/8: The current tools available are complex, ineffective, not built for SaaS… there’s no one tool to do 
+2025-12-25 01:06:13 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: The current tools available are complex, ineffective, not built for SaaS… there’s no one tool to do 
+2025-12-25 01:06:13 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: market_size, importance: medium
+2025-12-25 01:06:13 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:06:13 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:06:13 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 720 chars
+2025-12-25 01:06:13 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:06:14 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (123 chars)
+2025-12-25 01:06:14 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Effective SaaS CRM and messaging tools + targeted email list generation difficulties + low engagement of email campaigns"
+2025-12-25 01:06:14 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Effective SaaS CRM and messaging tools + targeted email list generation difficulties + low engagement of email campaigns"
+2025-12-25 01:06:14 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Effective SaaS CRM and messaging tools + targeted email list generation difficulties + low engagement of email campaigns
+2025-12-25 01:06:14 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Effective SaaS CRM and messaging tools + targeted email list generation difficulties + low engagement of email campaigns
+2025-12-25 01:06:14 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Effective SaaS CRM and messaging tools + targeted email list generation difficulties + low engagement of email campaigns
+2025-12-25 01:06:16 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:06:16 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Effective SaaS CRM and messaging tools include HubSpot and Customer.io. Targeted email list generati
+2025-12-25 01:06:16 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 6777 chars
+2025-12-25 01:06:16 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:06:16 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:06:16 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:06:16 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 7603 chars
+2025-12-25 01:06:16 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:06:32 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1370 chars)
+2025-12-25 01:06:32 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  1. VERDICT: Partially Verified
+2. CONFIDENCE: High
+3. EVIDENCE: The claim states that there's no one tool to do customer relationship management (CRM) and messaging for SaaS providers, which is parti
+2025-12-25 01:06:32 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: The current tools available are complex, ineffecti
+2025-12-25 01:06:32 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1370 chars
+2025-12-25 01:06:32 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 7
+2025-12-25 01:06:32 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 8/8: Product in development and testing since Jan, ready for public beta at intercomapp.com. Demo. Privat
+2025-12-25 01:06:32 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Product in development and testing since Jan, ready for public beta at intercomapp.com. Demo. Privat
+2025-12-25 01:06:32 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: traction, importance: medium
+2025-12-25 01:06:32 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:06:32 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:06:32 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 564 chars
+2025-12-25 01:06:32 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:06:33 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (87 chars)
+2025-12-25 01:06:33 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Product demo at intercomapp.com, ready for public beta, private beta testers excited"
+2025-12-25 01:06:33 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Product demo at intercomapp.com, ready for public beta, private beta testers excited"
+2025-12-25 01:06:33 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Product demo at intercomapp.com, ready for public beta, private beta testers excited
+2025-12-25 01:06:33 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Product demo at intercomapp.com, ready for public beta, private beta testers excited
+2025-12-25 01:06:33 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Product demo at intercomapp.com, ready for public beta, private beta testers excited
+2025-12-25 01:06:41 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:06:41 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Intercom's product demo is ready for public beta; private beta testers showed excitement. Intercom u
+2025-12-25 01:06:41 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 6206 chars
+2025-12-25 01:06:41 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:06:41 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:06:41 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:06:41 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6876 chars
+2025-12-25 01:06:41 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:06:54 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1191 chars)
+2025-12-25 01:06:54 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Partially verified
+Confidence: Medium
+Evidence: The sources provided mention that Intercom has a product in development, which is tested through private beta phases. Furthermore, they state 
+2025-12-25 01:06:54 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Product in development and testing since Jan, read
+2025-12-25 01:06:54 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1191 chars
+2025-12-25 01:06:54 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 8
+2025-12-25 01:06:54 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:93 | Completed verification of 8 claims
+2025-12-25 01:06:54 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:97 | STEP 4: Question Generation
+2025-12-25 01:07:25 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:102 | Questions generated successfully
+2025-12-25 01:07:25 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:103 | Questions length: 4043 characters
+2025-12-25 01:07:25 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:108 | STEP 5: Follow-up Email Generation
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:114 | Follow-up email drafted successfully
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:115 | Email length: 809 characters
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:119 | Compiling analysis results
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:128 | Analysis result compiled with 6 top-level keys
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:131 | Saving results to files
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | DEBUG | _save_results:159 | Saving results for intercom
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | DEBUG | _save_results:167 | Writing JSON to: sample_outputs/intercom_analysis.json
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | INFO | _save_results:170 | JSON analysis saved: sample_outputs/intercom_analysis.json
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | DEBUG | _save_results:174 | Writing report to: sample_outputs/intercom_report.txt
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | INFO | _save_results:177 | Text report saved: sample_outputs/intercom_report.txt
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:133 | Results saved to: sample_outputs/intercom_report.txt
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:138 | ============================================================
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:139 | Analysis completed successfully for: intercom.pdf
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:140 | ============================================================
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:42 | ============================================================
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:43 | Starting analysis for: wework-pitch-deck.pdf
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:44 | ============================================================
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:45 | PDF path: sample_inputs/wework-pitch-deck.pdf
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:46 | Output directory: sample_outputs
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:47 | Investor profile: {'name': 'Investor', 'focus_areas': ['market_size', 'traction', 'team'], 'investment_stage': 'seed', 'risk_tolerance': 'medium', 'sectors_of_interest': ['fintech', 'saas', 'marketplace']}
+2025-12-25 01:07:32 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:55 | STEP 1: PDF Content Extraction
+2025-12-25 01:07:32 | src.pdf_extractor | INFO | __init__:29 | Initializing PitchDeckExtractor for: wework-pitch-deck.pdf
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | __init__:30 | Full path: sample_inputs/wework-pitch-deck.pdf
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | __init__:31 | OCR enabled: True
+2025-12-25 01:07:32 | src.pdf_extractor | INFO | extract_text:35 | Starting text extraction from: wework-pitch-deck.pdf
+2025-12-25 01:07:32 | src.pdf_extractor | INFO | extract_text:41 | PDF has 13 pages
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 0 chars from page 1
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 0 chars from page 2
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 0 chars from page 3
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 0 chars from page 4
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 0 chars from page 5
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 0 chars from page 6
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 0 chars from page 7
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 0 chars from page 8
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 0 chars from page 9
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 0 chars from page 10
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 0 chars from page 11
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 0 chars from page 12
+2025-12-25 01:07:32 | src.pdf_extractor | DEBUG | extract_text:47 | Extracted 0 chars from page 13
+2025-12-25 01:07:32 | src.pdf_extractor | INFO | extract_text:50 | Standard extraction complete: 224 total chars
+2025-12-25 01:07:38 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:59 | Extracted 13 pages from PDF
+2025-12-25 01:07:38 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:60 | Text content length: 2338 characters
+2025-12-25 01:07:38 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:61 | Metadata: {'num_pages': 13, 'file_name': 'wework-pitch-deck.pdf', 'file_size': 1354120}
+2025-12-25 01:07:38 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:66 | STEP 2: Claim Extraction
+2025-12-25 01:07:38 | src.claim_verifier | INFO | extract_claims:38 | Starting claim extraction from text (2338 chars)
+2025-12-25 01:07:38 | src.claim_verifier | DEBUG | extract_claims:76 | Will attempt claim extraction up to 2 times
+2025-12-25 01:07:38 | src.claim_verifier | INFO | extract_claims:79 | Claim extraction attempt 1/2
+2025-12-25 01:07:38 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:07:38 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.3
+2025-12-25 01:07:38 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 3192 chars
+2025-12-25 01:07:38 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:08:05 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (2640 chars)
+2025-12-25 01:08:05 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Here is the analysis of the pitch deck content:
+
+1. Market size claims and growth statistics:
+   - CLAIM: 9OO°0 members, growing rapidly with top line growth accelerating due to a robust pipeline and
+2025-12-25 01:08:05 | src.claim_verifier | DEBUG | extract_claims:99 | Parsing LLM response (2640 chars)
+2025-12-25 01:08:05 | src.claim_verifier | DEBUG | extract_claims:101 | Parsed 0 claims from response
+2025-12-25 01:08:05 | src.claim_verifier | WARNING | extract_claims:114 | No claims extracted on attempt 1, retrying...
+2025-12-25 01:08:05 | src.claim_verifier | INFO | extract_claims:79 | Claim extraction attempt 2/2
+2025-12-25 01:08:05 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:08:05 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.3
+2025-12-25 01:08:05 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 3192 chars
+2025-12-25 01:08:05 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:08:26 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1990 chars)
+2025-12-25 01:08:26 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Here's the analysis of the startup pitch deck:
+
+1. Claim: WeWork founded in NYC with locations and members, revenue/member
+   - CATEGORY: traction
+   - IMPORTANCE: high
+   - SPECIFICS: 900 (locations
+2025-12-25 01:08:26 | src.claim_verifier | DEBUG | extract_claims:99 | Parsing LLM response (1990 chars)
+2025-12-25 01:08:26 | src.claim_verifier | DEBUG | extract_claims:101 | Parsed 10 claims from response
+2025-12-25 01:08:26 | src.claim_verifier | INFO | extract_claims:106 | Successfully extracted 10 claims on attempt 2
+2025-12-25 01:08:26 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:68 | Identified 10 verifiable claims
+2025-12-25 01:08:26 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:69 | Claims by category: {'unknown': 10}
+2025-12-25 01:08:26 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:70 | Claims by importance: {'unknown': 10}
+2025-12-25 01:08:26 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:75 | STEP 3: Claim Verification
+2025-12-25 01:08:26 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:84 | Claims sorted by importance (high→medium→low)
+2025-12-25 01:08:26 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 1/10: WeWork founded in NYC with locations and members, revenue/member
+2025-12-25 01:08:26 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: WeWork founded in NYC with locations and members, revenue/member
+2025-12-25 01:08:26 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:08:26 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:08:26 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:08:26 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 468 chars
+2025-12-25 01:08:26 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:08:27 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (41 chars)
+2025-12-25 01:08:27 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "WeWork revenue per member NYC location"
+2025-12-25 01:08:27 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "WeWork revenue per member NYC location"
+2025-12-25 01:08:27 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: WeWork revenue per member NYC location
+2025-12-25 01:08:27 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: WeWork revenue per member NYC location
+2025-12-25 01:08:27 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: WeWork revenue per member NYC location
+2025-12-25 01:08:31 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:08:31 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: WeWork's average revenue per member in NYC for Q2 2023 was $502. This reflects a 4% increase from Q2
+2025-12-25 01:08:31 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 5807 chars
+2025-12-25 01:08:31 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:08:31 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:08:31 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:08:31 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6381 chars
+2025-12-25 01:08:31 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:08:41 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (522 chars)
+2025-12-25 01:08:41 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Verified
+Confidence: High
+Evidence: The claim about WeWork's average revenue per member in NYC for Q2 2023 can be verified as accurate, as the provided source states that the ARPM was $502 i
+2025-12-25 01:08:41 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: WeWork founded in NYC with locations and members, 
+2025-12-25 01:08:41 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 522 chars
+2025-12-25 01:08:41 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 1
+2025-12-25 01:08:41 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 2/10: Financial data from 2012 to 2014 (Revenue and EBITDA)
+2025-12-25 01:08:41 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Financial data from 2012 to 2014 (Revenue and EBITDA)
+2025-12-25 01:08:41 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:08:41 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:08:41 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:08:41 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 457 chars
+2025-12-25 01:08:41 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:08:43 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (53 chars)
+2025-12-25 01:08:43 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Financial data (Revenue, EBITDA) from 2012 to 2014"
+2025-12-25 01:08:43 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Financial data (Revenue, EBITDA) from 2012 to 2014"
+2025-12-25 01:08:43 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Financial data (Revenue, EBITDA) from 2012 to 2014
+2025-12-25 01:08:43 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Financial data (Revenue, EBITDA) from 2012 to 2014
+2025-12-25 01:08:43 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Financial data (Revenue, EBITDA) from 2012 to 2014
+2025-12-25 01:08:46 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:08:46 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: For 2014, EBITDA was €2,020 million and revenues were €14,393 million. Whole Foods Market's 2014 EBI
+2025-12-25 01:08:46 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 6224 chars
+2025-12-25 01:08:46 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:08:46 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:08:46 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:08:46 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6787 chars
+2025-12-25 01:08:46 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:09:01 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (704 chars)
+2025-12-25 01:09:01 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  1. VERDICT: Verified
+2. CONFIDENCE: High
+3. EVIDENCE: The provided financial data in the Engie report (https://www.engie.com/sites/default/files/assets/documents/2019-09/gdf-suez-management-report-an
+2025-12-25 01:09:01 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Financial data from 2012 to 2014 (Revenue and EBIT
+2025-12-25 01:09:01 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 704 chars
+2025-12-25 01:09:01 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 2
+2025-12-25 01:09:01 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 3/10: WeWork is the only organized, global, well-capitalized provider of Space as a Service Model
+2025-12-25 01:09:01 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: WeWork is the only organized, global, well-capitalized provider of Space as a Service Model
+2025-12-25 01:09:01 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:09:01 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:09:01 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:09:01 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 495 chars
+2025-12-25 01:09:01 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:09:02 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (70 chars)
+2025-12-25 01:09:02 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "WeWork global provider of Space as a Service Model well-capitalized"
+2025-12-25 01:09:02 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "WeWork global provider of Space as a Service Model well-capitalized"
+2025-12-25 01:09:02 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: WeWork global provider of Space as a Service Model well-capitalized
+2025-12-25 01:09:02 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: WeWork global provider of Space as a Service Model well-capitalized
+2025-12-25 01:09:02 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: WeWork global provider of Space as a Service Model well-capitalized
+2025-12-25 01:09:04 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:09:04 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: WeWork is a well-capitalized global provider of flexible workspaces, having secured significant fund
+2025-12-25 01:09:04 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 7570 chars
+2025-12-25 01:09:04 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:09:04 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:09:04 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:09:04 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 8171 chars
+2025-12-25 01:09:04 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:09:19 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1371 chars)
+2025-12-25 01:09:19 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Partially Verified
+Confidence: High
+
+Evidence: The claim states that WeWork is the only organized, global, well-capitalized provider of Space as a Service Model. While WeWork is a well-estab
+2025-12-25 01:09:19 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: WeWork is the only organized, global, well-capital
+2025-12-25 01:09:19 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1371 chars
+2025-12-25 01:09:19 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 3
+2025-12-25 01:09:19 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 4/10: Millennials are redefining the workforce
+2025-12-25 01:09:19 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Millennials are redefining the workforce
+2025-12-25 01:09:19 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:09:19 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:09:19 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:09:19 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 444 chars
+2025-12-25 01:09:19 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:09:20 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (43 chars)
+2025-12-25 01:09:20 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Millennials workforce redefinition stats"
+2025-12-25 01:09:20 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Millennials workforce redefinition stats"
+2025-12-25 01:09:20 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Millennials workforce redefinition stats
+2025-12-25 01:09:20 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Millennials workforce redefinition stats
+2025-12-25 01:09:20 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Millennials workforce redefinition stats
+2025-12-25 01:09:24 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:09:24 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Millennials comprise 25% of the US workforce, prioritize work-life balance, and value education over
+2025-12-25 01:09:24 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 6546 chars
+2025-12-25 01:09:24 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:09:24 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:09:24 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:09:24 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 7096 chars
+2025-12-25 01:09:24 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:09:42 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1387 chars)
+2025-12-25 01:09:42 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Verified
+Confidence: High
+Evidence: The claim that millennials are redefining the workforce can be supported by multiple sources, including data from the U.S. Department of Labor showing tha
+2025-12-25 01:09:42 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Millennials are redefining the workforce
+2025-12-25 01:09:42 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1387 chars
+2025-12-25 01:09:42 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 4
+2025-12-25 01:09:42 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 5/10: Independent workforce as % of total US workforce from 2008 to 2020 is surging and projected to accel
+2025-12-25 01:09:42 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Independent workforce as % of total US workforce from 2008 to 2020 is surging and projected to accel
+2025-12-25 01:09:42 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:09:42 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:09:42 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:09:42 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 509 chars
+2025-12-25 01:09:42 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:09:43 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (77 chars)
+2025-12-25 01:09:43 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "US independent workforce percentage from 2008 to 2020 trend and projection"
+2025-12-25 01:09:43 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "US independent workforce percentage from 2008 to 2020 trend and projection"
+2025-12-25 01:09:43 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: US independent workforce percentage from 2008 to 2020 trend and projection
+2025-12-25 01:09:43 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: US independent workforce percentage from 2008 to 2020 trend and projection
+2025-12-25 01:09:43 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: US independent workforce percentage from 2008 to 2020 trend and projection
+2025-12-25 01:09:45 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:09:45 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: The independent workforce in the U.S. grew from 3 million in 2020 to 4.7 million in 2024. Projection
+2025-12-25 01:09:45 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 6348 chars
+2025-12-25 01:09:45 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:09:45 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:09:45 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:09:45 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6963 chars
+2025-12-25 01:09:45 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:10:02 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1230 chars)
+2025-12-25 01:10:02 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Partially verified
+Confidence: High
+
+Evidence: The provided web search results indicate a growth in the independent workforce in the U.S., with a 19% increase projected by 2024, as stated in
+2025-12-25 01:10:02 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Independent workforce as % of total US workforce f
+2025-12-25 01:10:02 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1230 chars
+2025-12-25 01:10:02 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 5
+2025-12-25 01:10:02 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 6/10: Top line growth is accelerating due to a robust pipeline and rising per member revenue
+2025-12-25 01:10:02 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Top line growth is accelerating due to a robust pipeline and rising per member revenue
+2025-12-25 01:10:02 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:10:02 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:10:02 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:10:02 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 490 chars
+2025-12-25 01:10:02 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:10:03 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (82 chars)
+2025-12-25 01:10:03 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "Top line growth acceleration with robust pipeline and rising per member revenue"
+2025-12-25 01:10:03 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "Top line growth acceleration with robust pipeline and rising per member revenue"
+2025-12-25 01:10:03 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: Top line growth acceleration with robust pipeline and rising per member revenue
+2025-12-25 01:10:03 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: Top line growth acceleration with robust pipeline and rising per member revenue
+2025-12-25 01:10:03 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: Top line growth acceleration with robust pipeline and rising per member revenue
+2025-12-25 01:10:06 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:10:06 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: Top-line growth is accelerating with strong new cohort contributions and a robust pipeline, while pe
+2025-12-25 01:10:06 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 5996 chars
+2025-12-25 01:10:06 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:10:06 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:10:06 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:10:06 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6592 chars
+2025-12-25 01:10:06 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:10:18 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1129 chars)
+2025-12-25 01:10:18 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Partially verified
+Confidence: High
+
+Evidence: The claim states that the top-line growth is accelerating due to a robust pipeline and rising per member revenue. The evidence from the sources
+2025-12-25 01:10:18 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Top line growth is accelerating due to a robust pi
+2025-12-25 01:10:18 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1129 chars
+2025-12-25 01:10:18 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 6
+2025-12-25 01:10:18 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 7/10: WeWork offers meaningful financial services
+2025-12-25 01:10:18 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: WeWork offers meaningful financial services
+2025-12-25 01:10:18 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:10:18 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:10:18 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:10:18 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 447 chars
+2025-12-25 01:10:18 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:10:19 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (35 chars)
+2025-12-25 01:10:19 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "WeWork offers financial services"
+2025-12-25 01:10:19 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "WeWork offers financial services"
+2025-12-25 01:10:19 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: WeWork offers financial services
+2025-12-25 01:10:19 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: WeWork offers financial services
+2025-12-25 01:10:19 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: WeWork offers financial services
+2025-12-25 01:10:21 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:10:21 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: WeWork offers flexible office solutions and business services for financial services companies. They
+2025-12-25 01:10:21 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 5203 chars
+2025-12-25 01:10:21 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:10:21 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:10:21 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:10:21 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 5756 chars
+2025-12-25 01:10:21 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:10:33 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1312 chars)
+2025-12-25 01:10:33 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  VERDICT: Partially Verified
+
+CONFIRMATION EVIDENCE: WeWork does offer flexible office solutions, customizable workspaces, support for startups and large firms, and partnerships that provide financial
+2025-12-25 01:10:33 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: WeWork offers meaningful financial services
+2025-12-25 01:10:33 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1312 chars
+2025-12-25 01:10:33 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 7
+2025-12-25 01:10:33 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 8/10: Comparison between WeWork standard office lease, membership/rent, upfront costs, office expenses, an
+2025-12-25 01:10:33 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Comparison between WeWork standard office lease, membership/rent, upfront costs, office expenses, an
+2025-12-25 01:10:33 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:10:33 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:10:33 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:10:33 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 557 chars
+2025-12-25 01:10:33 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:10:35 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (107 chars)
+2025-12-25 01:10:35 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "WeWork lease vs membership costs, upfront fees, office expenses, admin expenses compared to alternatives"
+2025-12-25 01:10:35 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "WeWork lease vs membership costs, upfront fees, office expenses, admin expenses compared to alternatives"
+2025-12-25 01:10:35 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: WeWork lease vs membership costs, upfront fees, office expenses, admin expenses compared to alternatives
+2025-12-25 01:10:35 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: WeWork lease vs membership costs, upfront fees, office expenses, admin expenses compared to alternatives
+2025-12-25 01:10:35 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: WeWork lease vs membership costs, upfront fees, office expenses, admin expenses compared to alternatives
+2025-12-25 01:10:39 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:10:39 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: WeWork offers flexible memberships with no long-term commitments, but traditional leases often have 
+2025-12-25 01:10:39 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 5823 chars
+2025-12-25 01:10:39 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:10:39 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:10:39 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:10:39 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6486 chars
+2025-12-25 01:10:39 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:10:53 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (1353 chars)
+2025-12-25 01:10:53 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Partially verified
+
+Confidence: Medium
+
+Evidence: The web search results provide a comparison between WeWork membership fees, upfront costs, office expenses, and administrative expenses comp
+2025-12-25 01:10:53 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Comparison between WeWork standard office lease, m
+2025-12-25 01:10:53 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 1353 chars
+2025-12-25 01:10:53 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 8
+2025-12-25 01:10:53 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 9/10: Leadership and vision of WeWork Co-Founders and C-level executives
+2025-12-25 01:10:53 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Leadership and vision of WeWork Co-Founders and C-level executives
+2025-12-25 01:10:53 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:10:53 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:10:53 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:10:53 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 470 chars
+2025-12-25 01:10:53 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:10:54 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (66 chars)
+2025-12-25 01:10:54 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "WeWork Co-Founders and C-level executives leadership and vision"
+2025-12-25 01:10:54 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "WeWork Co-Founders and C-level executives leadership and vision"
+2025-12-25 01:10:54 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: WeWork Co-Founders and C-level executives leadership and vision
+2025-12-25 01:10:54 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: WeWork Co-Founders and C-level executives leadership and vision
+2025-12-25 01:10:54 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: WeWork Co-Founders and C-level executives leadership and vision
+2025-12-25 01:10:57 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:10:57 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: WeWork was co-founded by Adam Neumann and Miguel McKelvey in 2010; Neumann's leadership led to rapid
+2025-12-25 01:10:57 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 6305 chars
+2025-12-25 01:10:57 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:10:57 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:10:57 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:10:57 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6881 chars
+2025-12-25 01:10:57 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:11:07 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (570 chars)
+2025-12-25 01:11:07 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  Verdict: Verified
+Confidence: High
+
+Evidence: The provided web search results support the claim that Adam Neumann and Miguel McKelvey are Co-Founders of WeWork. The sources also mention their leaders
+2025-12-25 01:11:07 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Leadership and vision of WeWork Co-Founders and C-
+2025-12-25 01:11:07 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 570 chars
+2025-12-25 01:11:07 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 9
+2025-12-25 01:11:07 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:88 | Verifying claim 10/10: Membership and board of directors of WeWork
+2025-12-25 01:11:07 | src.claim_verifier | INFO | verify_claim:180 | Verifying claim: Membership and board of directors of WeWork
+2025-12-25 01:11:07 | src.claim_verifier | DEBUG | verify_claim:181 | Claim category: None, importance: None
+2025-12-25 01:11:07 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:11:07 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.1
+2025-12-25 01:11:07 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 447 chars
+2025-12-25 01:11:07 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:11:07 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (43 chars)
+2025-12-25 01:11:07 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  "WeWork membership and board of directors"
+2025-12-25 01:11:07 | src.claim_verifier | DEBUG | _generate_search_query:287 | Raw LLM search query:  "WeWork membership and board of directors"
+2025-12-25 01:11:07 | src.claim_verifier | DEBUG | _generate_search_query:288 | Cleaned search query: WeWork membership and board of directors
+2025-12-25 01:11:07 | src.claim_verifier | DEBUG | verify_claim:184 | Generated search query: WeWork membership and board of directors
+2025-12-25 01:11:07 | src.claim_verifier | DEBUG | verify_claim:190 | Searching Tavily with query: WeWork membership and board of directors
+2025-12-25 01:11:10 | src.claim_verifier | INFO | verify_claim:203 | Tavily returned 5 results
+2025-12-25 01:11:10 | src.claim_verifier | DEBUG | verify_claim:208 | Tavily AI answer: WeWork's current CEO is John Santora. The board includes Anant Yardi after a 2024 restructuring. Ada
+2025-12-25 01:11:10 | src.claim_verifier | DEBUG | verify_claim:218 | Search results length: 6386 chars
+2025-12-25 01:11:10 | src.claim_verifier | DEBUG | verify_claim:243 | Analyzing verification with LLM
+2025-12-25 01:11:10 | src.claim_verifier | DEBUG | _call_local_llm:305 | Calling Ollama LLM at http://localhost:11434/api/generate
+2025-12-25 01:11:10 | src.claim_verifier | DEBUG | _call_local_llm:306 | Model: mistral:7b, Temperature: 0.2
+2025-12-25 01:11:10 | src.claim_verifier | DEBUG | _call_local_llm:307 | Prompt length: 6939 chars
+2025-12-25 01:11:10 | src.claim_verifier | DEBUG | _call_local_llm:311 | Sending POST request to Ollama (timeout=300s)
+2025-12-25 01:11:24 | src.claim_verifier | INFO | _call_local_llm:315 | LLM response received (925 chars)
+2025-12-25 01:11:24 | src.claim_verifier | DEBUG | _call_local_llm:316 | LLM response preview:  1. VERDICT: Verified
+2. CONFIDENCE: High
+3. EVIDENCE: The claim about the current CEO of WeWork, John Santora, can be found in the source from the WeWork newsroom (<https://www.wework.com/newsroom/we
+2025-12-25 01:11:24 | src.claim_verifier | INFO | verify_claim:249 | Verification complete for claim: Membership and board of directors of WeWork
+2025-12-25 01:11:24 | src.claim_verifier | DEBUG | verify_claim:257 | Verification result length: 925 chars
+2025-12-25 01:11:24 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:91 | Verification completed for claim 10
+2025-12-25 01:11:24 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:93 | Completed verification of 10 claims
+2025-12-25 01:11:24 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:97 | STEP 4: Question Generation
+2025-12-25 01:11:51 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:102 | Questions generated successfully
+2025-12-25 01:11:51 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:103 | Questions length: 3482 characters
+2025-12-25 01:11:51 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:108 | STEP 5: Follow-up Email Generation
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:114 | Follow-up email drafted successfully
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:115 | Email length: 1414 characters
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:119 | Compiling analysis results
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | DEBUG | analyze_pitch_deck:128 | Analysis result compiled with 6 top-level keys
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:131 | Saving results to files
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | DEBUG | _save_results:159 | Saving results for wework-pitch-deck
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | DEBUG | _save_results:167 | Writing JSON to: sample_outputs/wework-pitch-deck_analysis.json
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | INFO | _save_results:170 | JSON analysis saved: sample_outputs/wework-pitch-deck_analysis.json
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | DEBUG | _save_results:174 | Writing report to: sample_outputs/wework-pitch-deck_report.txt
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | INFO | _save_results:177 | Text report saved: sample_outputs/wework-pitch-deck_report.txt
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:133 | Results saved to: sample_outputs/wework-pitch-deck_report.txt
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:138 | ============================================================
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:139 | Analysis completed successfully for: wework-pitch-deck.pdf
+2025-12-25 01:12:00 | src.pitch_deck_analyzer | INFO | analyze_pitch_deck:140 | ============================================================

@@ -20,7 +20,6 @@ Sago/
 │   └── gmail_integration.py      # Gmail monitoring & email sending
 ├── decks/                        # Sample pitch decks
 │   ├── airbnb-original-deck-2008-160901110708.pdf
-│   ├── uber-pitch-deck.pdf
 │   ├── wework-pitch-deck.pdf
 │   └── intercom.pdf
 ├── sample_outputs/               # Analysis results (JSON + TXT reports)
@@ -87,7 +86,6 @@ Get Tavily API key: https://tavily.com
 
 ```bash
 python main.py decks/airbnb-original-deck-2008-160901110708.pdf
-python main.py decks/uber-pitch-deck.pdf
 python main.py decks/wework-pitch-deck.pdf
 python main.py decks/intercom.pdf
 ```
@@ -126,6 +124,7 @@ Each analysis generates two files in `sample_outputs/`:
 - **Web Verification**: Uses Tavily API to verify claims via web search
 - **All Claims Verified**: Verifies every extracted claim (not just top 5)
 - **Local LLM**: 100% local processing with Mistral 7B (no cloud API costs)
+- **Comprehensive Logging**: Detailed logs in `logs/` directory for debugging and monitoring
 
 ## 🏗️ System Architecture
 
@@ -139,6 +138,8 @@ PDF Input → OCR (if needed) → Claim Extraction (Mistral 7B)
 ```
 
 ## 🚨 Troubleshooting
+
+**Check logs first:** All runs generate detailed logs in `logs/pitch_deck_analyzer_TIMESTAMP.log`
 
 **Ollama not running:**
 ```bash
@@ -160,6 +161,8 @@ pdftoppm -v
 rm token.json  # Delete old token
 python main.py --gmail  # Re-authenticate
 ```
+
+**Zero claims extracted:** Check logs for LLM errors, timeouts, or parsing issues
 
 ## 👤 Author
 

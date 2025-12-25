@@ -2,14 +2,19 @@
 import PyPDF2
 from typing import Dict, List
 from pathlib import Path
+from .logger_config import setup_logger
+
+logger = setup_logger(__name__)
 
 # Optional OCR support for image-based PDFs
 try:
     from pdf2image import convert_from_path
     import pytesseract
     OCR_AVAILABLE = True
+    logger.info("OCR dependencies (pdf2image, pytesseract) available")
 except ImportError:
     OCR_AVAILABLE = False
+    logger.warning("OCR dependencies not available - image-based PDFs may not extract properly")
 
 
 class PitchDeckExtractor:
@@ -21,18 +26,28 @@ class PitchDeckExtractor:
         self.structured_data = {}
         self.use_ocr = use_ocr and OCR_AVAILABLE
 
+        logger.info(f"Initializing PitchDeckExtractor for: {self.pdf_path.name}")
+        logger.debug(f"Full path: {self.pdf_path}")
+        logger.debug(f"OCR enabled: {self.use_ocr}")
+
     def extract_text(self) -> str:
         """Extract all text from PDF. Falls back to OCR if text extraction yields little content."""
+        logger.info(f"Starting text extraction from: {self.pdf_path.name}")
+
         # Try standard text extraction first
         with open(self.pdf_path, 'rb') as file:
             pdf_reader = PyPDF2.PdfReader(file)
+            num_pages = len(pdf_reader.pages)
+            logger.info(f"PDF has {num_pages} pages")
             text_parts = []
 
             for page_num, page in enumerate(pdf_reader.pages, 1):
                 page_text = page.extract_text()
                 text_parts.append(f"--- Page {page_num} ---\n{page_text}\n")
+                logger.debug(f"Extracted {len(page_text)} chars from page {page_num}")
 
             self.text_content = "\n".join(text_parts)
+            logger.info(f"Standard extraction complete: {len(self.text_content)} total chars")
 
         # Check if we got meaningful text (more than just page markers and numbers)
         actual_text = self.text_content.replace("--- Page", "").replace("---", "").strip()

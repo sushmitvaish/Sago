@@ -221,6 +221,7 @@ gmail.send_analysis_email(investor, email)
 | **OCR Engine** | Tesseract + pdf2image | Handle image-based/scanned PDFs |
 | **Email Integration** | Gmail API | Seamless inbox monitoring |
 | **Web Verification** | Tavily API | Real-time claim verification |
+| **Logging** | Python logging | Comprehensive debugging and monitoring |
 | **Language** | Python 3.8+ | System implementation |
 
 ### Why Local LLM (Mistral 7B)?
@@ -313,6 +314,7 @@ Analysis Results → JSON + Report → Email Delivery → Investor Action
 - Single-threaded processing
 - Local file storage
 - Manual triggering
+- File-based logging in `logs/` directory
 
 ### Production Enhancements
 1. **Distributed Processing**: Queue system (Celery/RabbitMQ)
@@ -320,7 +322,7 @@ Analysis Results → JSON + Report → Email Delivery → Investor Action
 3. **Caching**: Redis for frequently accessed data
 4. **Multi-user**: User management and authentication
 5. **Cloud Deployment**: AWS Lambda + S3 for serverless
-6. **Monitoring**: Logging, metrics, error tracking
+6. **Monitoring**: Centralized logging (ELK stack), metrics (Prometheus), error tracking (Sentry)
 
 ---
 
